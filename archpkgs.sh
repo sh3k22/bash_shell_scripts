@@ -5,6 +5,7 @@ packages=(
 		eza
 		btop
 		fzf
+		fish
 		neovim
 		starship
 		ranger
