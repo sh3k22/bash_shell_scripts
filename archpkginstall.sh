@@ -31,10 +31,8 @@ packages=(
 		awww
 		dracula-gtk-theme
 		caelestia-sddm-locklike-git
+		hyprcursor-dracula-kde-git
 	
-	# Proton
-		proton-vpn-qt-app
-		proton-pass-bin
 )
 
 for package in ${packages[@]}; do
